@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière Interiors — Design That Feels Like Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="top">
+    <div class="nav__logo">Lumière</div>
+    <nav class="nav__links">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn btn--outline">Get in Touch</a>
+    </nav>
+    <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Get in Touch</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Interior Design Studio</p>
+      <h1 class="hero__title">Spaces That<br /><em>Tell Your Story</em></h1>
+      <p class="hero__sub">We craft interiors that balance beauty, function, and the quiet details that make a house feel like home.</p>
+      <div class="hero__cta">
+        <a href="#work" class="btn btn--primary">View Our Work</a>
+        <a href="#contact" class="btn btn--ghost">Book a Consultation</a>
+      </div>
+    </div>
+    <div class="hero__image">
+      <div class="hero__img-wrap">
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900&auto=format&fit=crop" alt="Elegant living room interior" />
+      </div>
+      <div class="hero__badge">
+        <span class="hero__badge-num">12+</span>
+        <span class="hero__badge-text">Years of Experience</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stats__item"><span class="stats__num">320+</span><span class="stats__label">Projects Completed</span></div>
+    <div class="stats__item"><span class="stats__num">98%</span><span class="stats__label">Client Satisfaction</span></div>
+    <div class="stats__item"><span class="stats__num">12</span><span class="stats__label">Design Awards</span></div>
+    <div class="stats__item"><span class="stats__num">8</span><span class="stats__label">Cities Served</span></div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="work" id="work">
+    <div class="section-header">
+      <p class="section-eyebrow">Portfolio</p>
+      <h2 class="section-title">Selected Work</h2>
+    </div>
+    <div class="work__grid">
+      <div class="work__card work__card--large">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&auto=format&fit=crop" alt="Modern living room" />
+        <div class="work__overlay"><p class="work__tag">Residential</p><h3>The Harlow Residence</h3></div>
+      </div>
+      <div class="work__card">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&auto=format&fit=crop" alt="Luxury kitchen" />
+        <div class="work__overlay"><p class="work__tag">Kitchen</p><h3>Marble & Oak Kitchen</h3></div>
+      </div>
+      <div class="work__card">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&auto=format&fit=crop" alt="Bedroom design" />
+        <div class="work__overlay"><p class="work__tag">Bedroom</p><h3>Serene Master Suite</h3></div>
+      </div>
+      <div class="work__card">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&auto=format&fit=crop" alt="Office interior" />
+        <div class="work__overlay"><p class="work__tag">Commercial</p><h3>Studio Loft Office</h3></div>
+      </div>
+      <div class="work__card work__card--large">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&auto=format&fit=crop" alt="Dining room" />
+        <div class="work__overlay"><p class="work__tag">Dining</p><h3>The Amber Dining Room</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header">
+      <p class="section-eyebrow">What We Do</p>
+      <h2 class="section-title">Our Services</h2>
+    </div>
+    <div class="services__grid">
+      <div class="services__card">
+        <div class="services__icon">&#9632;</div>
+        <h3>Full Interior Design</h3>
+        <p>End-to-end design from concept to completion — furniture, finishes, lighting, and every detail in between.</p>
+      </div>
+      <div class="services__card">
+        <div class="services__icon">&#9633;</div>
+        <h3>Space Planning</h3>
+        <p>Optimized layouts that maximize flow, function, and the feeling of space in any room or floor plan.</p>
+      </div>
+      <div class="services__card">
+        <div class="services__icon">&#9651;</div>
+        <h3>Color Consultation</h3>
+        <p>Expert color palettes that set the right mood, complement your architecture, and stand the test of time.</p>
+      </div>
+      <div class="services__card">
+        <div class="services__icon">&#9670;</div>
+        <h3>Furniture Sourcing</h3>
+        <p>Access to exclusive trade vendors and custom makers to find pieces that are uniquely yours.</p>
+      </div>
+      <div class="services__card">
+        <div class="services__icon">&#9711;</div>
+        <h3>Renovation Styling</h3>
+        <p>Design direction for renovations — material selection, contractor coordination, and on-site oversight.</p>
+      </div>
+      <div class="services__card">
+        <div class="services__icon">&#9654;</div>
+        <h3>Virtual Design</h3>
+        <p>Remote design packages for clients anywhere — full design boards, shopping lists, and 3D renders.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="section-header">
+      <p class="section-eyebrow">How It Works</p>
+      <h2 class="section-title">Our Process</h2>
+    </div>
+    <div class="process__steps">
+      <div class="process__step">
+        <span class="process__num">01</span>
+        <h3>Discovery Call</h3>
+        <p>We learn about your lifestyle, taste, and goals in a free 30-minute consultation.</p>
+      </div>
+      <div class="process__line"></div>
+      <div class="process__step">
+        <span class="process__num">02</span>
+        <h3>Concept Design</h3>
+        <p>We present mood boards, layouts, and material palettes tailored to your vision.</p>
+      </div>
+      <div class="process__line"></div>
+      <div class="process__step">
+        <span class="process__num">03</span>
+        <h3>Refinement</h3>
+        <p>We refine every detail together until the design feels exactly right.</p>
+      </div>
+      <div class="process__line"></div>
+      <div class="process__step">
+        <span class="process__num">04</span>
+        <h3>Installation</h3>
+        <p>We manage procurement and installation so you can walk into a finished space.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header">
+      <p class="section-eyebrow">Kind Words</p>
+      <h2 class="section-title">What Clients Say</h2>
+    </div>
+    <div class="testimonials__grid">
+      <div class="testimonials__card">
+        <p class="testimonials__quote">"Lumière transformed our apartment into something we never imagined possible. Every room feels intentional and warm."</p>
+        <div class="testimonials__author">
+          <div class="testimonials__avatar">S</div>
+          <div><strong>Sarah M.</strong><span>Homeowner, New York</span></div>
+        </div>
+      </div>
+      <div class="testimonials__card testimonials__card--featured">
+        <p class="testimonials__quote">"The attention to detail is unmatched. They listened to everything we wanted and delivered beyond our expectations."</p>
+        <div class="testimonials__author">
+          <div class="testimonials__avatar">J</div>
+          <div><strong>James & Priya K.</strong><span>Residential Client, Chicago</span></div>
+        </div>
+      </div>
+      <div class="testimonials__card">
+        <p class="testimonials__quote">"Our office redesign boosted team morale immediately. Clients always comment on how beautiful the space is."</p>
+        <div class="testimonials__author">
+          <div class="testimonials__avatar">R</div>
+          <div><strong>Rachel T.</strong><span>CEO, Bloom Studio</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about__image">
+      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&auto=format&fit=crop" alt="Interior designer at work" />
+    </div>
+    <div class="about__content">
+      <p class="section-eyebrow">About Us</p>
+      <h2 class="section-title">Design With Purpose</h2>
+      <p>Lumière Interiors was founded on a simple belief: great design should feel effortless. We're a boutique studio based in New York, working with residential and commercial clients who want spaces that are as functional as they are beautiful.</p>
+      <p>Our lead designer, <strong>Isabelle Laurent</strong>, brings over 12 years of experience across luxury residential, hospitality, and commercial projects. Every project is personal to us.</p>
+      <a href="#contact" class="btn btn--primary">Work With Us</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__content">
+      <p class="section-eyebrow">Let's Talk</p>
+      <h2 class="section-title">Start Your Project</h2>
+      <p>Ready to transform your space? Fill out the form and we'll be in touch within 24 hours.</p>
+      <div class="contact__info">
+        <div><span>&#9993;</span> hello@lumiereinteriors.com</div>
+        <div><span>&#9742;</span> +1 (212) 555-0192</div>
+        <div><span>&#9679;</span> New York, NY</div>
+      </div>
+    </div>
+    <form class="contact__form" onsubmit="handleSubmit(event)">
+      <div class="form__row">
+        <div class="form__group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Jane Smith" required />
+        </div>
+        <div class="form__group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="jane@example.com" required />
+        </div>
+      </div>
+      <div class="form__group">
+        <label for="service">Service Interested In</label>
+        <select id="service">
+          <option value="">Select a service...</option>
+          <option>Full Interior Design</option>
+          <option>Space Planning</option>
+          <option>Color Consultation</option>
+          <option>Furniture Sourcing</option>
+          <option>Renovation Styling</option>
+          <option>Virtual Design</option>
+        </select>
+      </div>
+      <div class="form__group">
+        <label for="message">Tell Us About Your Project</label>
+        <textarea id="message" rows="4" placeholder="Describe your space, goals, and timeline..."></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+      <p class="form__success" id="formSuccess">Thank you! We'll be in touch soon.</p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="nav__logo">Lumière</div>
+        <p>Crafting interiors that feel like home since 2012.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navigate</h4>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__links">
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Houzz</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Lumière Interiors. All rights reserved.</p>
+      <a href="#top" class="footer__back">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
